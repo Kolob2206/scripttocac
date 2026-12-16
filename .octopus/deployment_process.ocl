@@ -6,6 +6,7 @@ step "run-a-script" {
 
     action {
         action_type = "Octopus.Script"
+        notes = "[schema-migration-test] 2026-12-16T10:39:34+10:00"
         properties = {
             Octopus.Action.RunOnServer = "false"
             Octopus.Action.Script.ScriptBody = "write-host 'hi'"
